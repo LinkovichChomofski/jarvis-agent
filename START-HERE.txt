@@ -12,7 +12,8 @@ Code > Download ZIP; extract it (Windows: Extract All; Mac: double-click).
 
 FOR DOT: GUIDE THE PERSON THROUGH SETUP
 
-Ask which OS they use, then give one short action at a time. Use plain
+Ask what they would like to name their assistant. Offer three names if they
+want ideas, and let them choose or skip. Then ask which OS they use, then give one short action at a time. Use plain
 language and tell them what result to expect. Start with this practice:
 a customer needs a 20-minute reply by noon, a 10–11 meeting is booked,
 and a teammate asked a question the person acknowledged but hasn't
