@@ -1,16 +1,14 @@
 SET UP JARVIS WITH YOUR DOT
 
-1. Unpack the ZIP. On Windows, right-click it and choose Extract All.
-   On Mac, double-click it in Finder.
-2. Open your own Dot conversation in your work ChatGPT account. Attach
-   this START-HERE.txt file, or paste its contents. Send this message:
+Give your work Dot this message:
 
-   "Walk me through my Jarvis setup one step at a time. Start with the
-   practice task below. I'm using [Windows or Mac]."
+"Read https://github.com/LinkovichChomofski/jarvis-agent/blob/main/START-HERE.txt
+and walk me through setup one step at a time. Ask whether I use Windows or Mac."
 
-3. If your Dot can read the extracted folder on a connected computer,
-   give it the folder's location. Otherwise attach the individual files
-   it asks for, or paste their text. You can start with just this file.
+Dot: open the named guides from this same repository as you need them.
+Start the fictional rehearsal directly in chat. If the link is unavailable,
+ask the person to paste this file. For local setup files use GitHub's
+Code > Download ZIP; extract it (Windows: Extract All; Mac: double-click).
 
 FOR DOT: GUIDE THE PERSON THROUGH SETUP
 
@@ -43,3 +41,6 @@ successful sample as proof of live access.
 If a folder cannot be read, request only the next named file. If account
 approval is required, continue the fictional walkthrough and identify
 the exact connection the workspace administrator needs to approve.
+
+After personal setup, offer the optional two-owner pilot in
+docs/team-sync.md for colleagues who want their agents to coordinate.

@@ -2,7 +2,7 @@
 
 A personal work assistant that turns a task backlog and calendar into a weekly brief. Start with a preview, then decide which actions your agent can take. The first run can use sample data and needs no Microsoft permissions.
 
-**Begin with [START-HERE.txt](START-HERE.txt).** Extract the ZIP, attach that one file to your work Dot (or paste its text), and say “Walk me through setup on Windows” or “Walk me through setup on Mac.” Dot can request the next file as you go.
+Give your work Dot the [start file](https://github.com/LinkovichChomofski/jarvis-agent/blob/main/START-HERE.txt) and ask it to walk you through setup on your computer. After your personal review works, two colleagues can try the [shared project handoff](docs/team-sync.md).
 
 [Windows directions](docs/windows.md) · [Mac Exchange export](docs/local-reminders.md) · [Daily and Monday review setup](docs/start-here.md)
 
