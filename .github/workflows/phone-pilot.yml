@@ -1,0 +1,17 @@
+name: Jarvis phone pilot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fictional-question:
+    if: toJSON(github.event.repository.private) == 'false' && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Ask the fictional responder and record its receipt
+        shell: bash
+        run: python3 -m sandbox.cloud.phone_pilot | tee -a "$GITHUB_STEP_SUMMARY"
