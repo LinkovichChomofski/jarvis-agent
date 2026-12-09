@@ -19,3 +19,5 @@ Each owner enrolls their own responder and grants an explicit policy for named c
 Use a single request ID for retries, a short timeout, a bounded number of follow-ups, and a revocable audit record. If a fact is missing or a decision is needed, return “needs owner input.” Ask the owner through an approved channel and make the eventual response retrievable under the same ID. Prove that notification or retrieval route before promising asynchronous replies.
 
 Acceptance: two enrolled coworkers, one fictional project. Verify an in-scope answer and measure round-trip time. Verify refusal for another project and after revocation, escalation for a new commitment, and one response for a retried request. Do not expose private briefs or send a Teams message as a side effect.
+
+Try the [offline responder demo](../sandbox/README.md) before enrolling a colleague.
