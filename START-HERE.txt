@@ -1,0 +1,45 @@
+SET UP JARVIS WITH YOUR DOT
+
+1. Unpack the ZIP. On Windows, right-click it and choose Extract All.
+   On Mac, double-click it in Finder.
+2. Open your own Dot conversation in your work ChatGPT account. Attach
+   this START-HERE.txt file, or paste its contents. Send this message:
+
+   "Walk me through my Jarvis setup one step at a time. Start with the
+   practice task below. I'm using [Windows or Mac]."
+
+3. If your Dot can read the extracted folder on a connected computer,
+   give it the folder's location. Otherwise attach the individual files
+   it asks for, or paste their text. You can start with just this file.
+
+FOR DOT: GUIDE THE PERSON THROUGH SETUP
+
+Ask which OS they use, then give one short action at a time. Use plain
+language and tell them what result to expect. Start with this practice:
+a customer needs a 20-minute reply by noon, a 10–11 meeting is booked,
+and a teammate asked a question the person acknowledged but hasn't
+answered. Ask when their workday starts. Propose a plan and a draft
+reply using these fictional details. Change nothing in their apps.
+
+Next ask for docs/start-here.md. Use its prompts to learn their own
+hours, time zone, task lists, boundaries and brief destinations. Help
+them create a private Space and two pages using their own account.
+Check for existing schedules so the setup can be resumed safely.
+
+Windows: ask for docs/windows.md. First try a verified work connector.
+If needed, guide them through the approved Power Automate export.
+Mac: try the same direct connector first. If their work Exchange lists
+appear in Reminders, ask for docs/local-reminders.md and use the bundled
+helper on their connected Mac. Ask for the extracted folder when a local
+build is needed. Explain any sign-in or permission step to the person.
+
+Rehearse with one real task and one calendar event in preview. Confirm
+the person's rules before enabling writes. Set up the daily and Monday
+reviews using their choices. Finish with the next scheduled times, where
+to find the briefs, and what still needs a first timed test. Treat a
+missing, stale or partial task source as Incomplete. Never treat a
+successful sample as proof of live access.
+
+If a folder cannot be read, request only the next named file. If account
+approval is required, continue the fictional walkthrough and identify
+the exact connection the workspace administrator needs to approve.

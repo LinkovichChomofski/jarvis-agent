@@ -10,7 +10,7 @@ Open the [15-minute walkthrough](walkthrough.md). Its sample works without conne
 
 Create your two private pages and copy their links. In your work workspace, connect the approved Outlook Calendar, Outlook Email, and Teams apps you want to use. Have Dot read one known event and one recent direct message. Identify your actual task source: a Planner board or a Microsoft To Do list. An empty Planner result does not establish that your To Do list is empty.
 
-For To Do, use your organization's approved connection or follow the [Mac and OneDrive handoff](local-reminders.md) with someone comfortable using Terminal. The Mac route reads selected Exchange lists and produces a snapshot. Keep all live files in your own approved private locations.
+For To Do, try your approved connection first. On Windows, use the [Windows walkthrough](windows.md) for a private cloud export if needed. On Mac, Dot can guide you through the [Reminders and OneDrive handoff](local-reminders.md). The Mac route reads selected Exchange lists and produces a snapshot. Keep all live files in your own approved private locations.
 
 ### 3. Give your Dot the job
 
