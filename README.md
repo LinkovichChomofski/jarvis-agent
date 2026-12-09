@@ -2,9 +2,12 @@
 
 A personal work assistant that turns a task backlog and calendar into a weekly brief. Start with a preview, then decide which actions your agent can take. The first run can use sample data and needs no Microsoft permissions.
 
+**New here? [Set up your own Jarvis](docs/start-here.md)** for the daily review, Monday brief, and Teams follow-ups.
+
 - [Set up your agent](docs/setup.md) walks through ChatGPT, your work apps, and the first private brief.
 - [15-minute walkthrough](docs/walkthrough.md) is a hands-on exercise for people new to AI.
 - [Jarvis weekly skill](.agents/skills/jarvis-weekly/SKILL.md) contains the reusable workflow for Codex.
+- [Local Apple Reminders runner](docs/local-reminders.md) can create a private weekly preview on a Mac.
 - [Sample week](examples/sample-week.json) is fictional and works with the optional offline planner.
 
 ## What you can try today

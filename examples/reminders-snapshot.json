@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2027-01-11T15:30:00Z",
+  "lists": ["Sample Tasks"],
+  "tasks": [
+    {"id": "one", "list": "Sample Tasks", "title": "Confirm kickoff agenda", "due": "2027-01-08", "priority": 1},
+    {"id": "two", "list": "Sample Tasks", "title": "Prepare product questions", "due": "2027-01-11", "priority": 5},
+    {"id": "three", "list": "Sample Tasks", "title": "Review training outline", "priority": 0},
+    {"id": "four", "list": "Sample Tasks", "title": "Review next milestone", "due": "2027-01-19", "priority": 0}
+  ]
+}
